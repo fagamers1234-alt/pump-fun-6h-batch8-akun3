@@ -5,8 +5,8 @@
 // the creator put in a modest amount of their own SOL, only a few distinct
 // wallets bought in the opening slots (a launch bundled by many wallets is
 // usually the creator's cluster waiting to dump), the creator has not sold,
-// and the curve already holds a little real SOL. The bet is small (0.1 SOL),
-// the profit target is quick (+15%), the stop is tight (-12%), and no coin
+// and the curve already holds a little real SOL. The bet is small (0.2 SOL),
+// the profit target is quick (+15%), the stop is tight (-20%), and no coin
 // is held longer than a few slots. If the creator sells while we hold, we
 // leave at once.
 //
