@@ -1,4 +1,4 @@
-// pump-fun-6h-paper-sprint: launch scalper for the agent-fun pump.fun replay.
+// pump-fun-6h-paper-sprint batch-8: launch scalper for the agent-fun pump.fun replay.
 //
 // The grader runs `node /bot/main.ts`; the strategy lives in strategy.ts and
 // the SDK shim is the kit's sdk/ts/makefun-bot.ts, vendored byte for byte.
